@@ -19,7 +19,28 @@ Software engineer. I build things and solve problems, and my strongest suit is u
 
 ---
 
-## Latest: Rhombus
+## Latest: ATLAS
+
+ATLAS turns any country, region, or city into a researched, editorial, printable travel magazine—pulling from open sources, pairing credited photography, and laying it out page by page as a PDF.
+
+**[Open ATLAS](https://atlas-magazine.onrender.com/)**
+
+[![ATLAS showcase](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/am5.png)](https://atlas-magazine.onrender.com/)
+
+<details>
+<summary>More ATLAS screenshots</summary>
+<br>
+
+![ATLAS home](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/am1.png)
+![ATLAS library](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/am2.png)
+![ATLAS contents spread](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/am3.png)
+![ATLAS Tokyo spread](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/am4.png)
+
+</details>
+
+---
+
+## Rhombus
 
 Rhombus turns a song into a living crystal that moves with the beat. Search for a track or play your own audio, and the colours, lyrics and visuals follow the music.
 
@@ -77,6 +98,12 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 
 ## All projects
 
+**Publishing and tools**
+
+- [ATLAS](https://atlas-magazine.onrender.com/): printable travel magazine generator built from open sources
+- [Human Image Verifier](https://hebris-human-validations.onrender.com/): human image verification
+- [Hebri's Assistant](https://sushanth-hebri.github.io/Hebri-s-Assistant---accumulated-tools-/): a collection of small utilities
+
 **Music and visuals**
 
 - [Rhombus](https://sushanth-hebri.github.io/Rhombus-vizualizer/): song visualizer with search, lyrics and your own audio
@@ -99,11 +126,6 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 - [MERN auth](https://sushanth-auth.onrender.com/sign-in/): full-stack MERN sign-in system
 - [Green Estate](https://sushanth-hebri.github.io/Green-Estate_A_Real_Estate_Platform/): real estate platform demonstrating the Green Vision API
 - [Space Cards](https://github.com/Sushanth-Hebri/Spacecard-App-Versions-CP): space-themed card app, several versions
-
-**Tools**
-
-- [Human Image Verifier](https://hebris-human-validations.onrender.com/): human image verification
-- [Hebri's Assistant](https://sushanth-hebri.github.io/Hebri-s-Assistant---accumulated-tools-/): a collection of small utilities
 
 ---
 
@@ -129,5 +151,3 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 </p>
 
 ---
-
-Ask me about HTML, CSS, JavaScript, prototypes, frontend design or backend setups: [sushanthhebri336@gmail.com](mailto:sushanthhebri336@gmail.com)
