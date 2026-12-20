@@ -8,7 +8,7 @@
 
 Software engineer. I build things and solve problems, and my strongest suit is user experience and interface: how a product feels to use, and the engineering that makes it work.
 
-[Portfolio](https://sushanth-hebri.onrender.com/) · [LinkedIn](https://linkedin.com/in/sushanth_hebri) · [CodePen](https://codepen.io/sushanth-hebri) · [X](https://twitter.com/sushanth_hebri) · [LeetCode](https://www.leetcode.com/sushanth_hebri) · [Email](mailto:sushanthhebri336@gmail.com)
+[Portfolio](https://sushanth-hebri.onrender.com/) · [LinkedIn](https://linkedin.com/in/sushanth_hebri) · [CodePen](https://codepen.io/sushanth-hebri) · [X](https://twitter.com/sushanth_hebri) · [LeetCode](https://www.leetcode.com/sushanth_hebri) 
 
 ---
 
