@@ -46,9 +46,8 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 
 **[Open Rhombus](https://sushanth-hebri.github.io/Rhombus-vizualizer/)**
 
-![Rhombus home page](https://github.com/Sushanth-Hebri/Sushanth-Hebri/raw/main/Screenshot%202026-10-21%20131342.png)
+![Rhombus home page](https://github.com/Sushanth-Hebri/Sushanth-Hebri/blob/main/Screenshot%202026-12-25%20221906.png)
 
-![Rhombus visualizer](https://github.com/Sushanth-Hebri/Sushanth-Hebri/blob/main/Screenshot%202026-10-21%20132758.png)
 
 ---
 
