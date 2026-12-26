@@ -48,7 +48,10 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 
 ![Rhombus home page](https://github.com/Sushanth-Hebri/Sushanth-Hebri/blob/main/Screenshot%202026-12-25%20221906.png)
 
+## Apex rush
 
+Multiplayer racing game with voice chat feature for private lobby
+![Race now](https://apex-rush-etdx.onrender.com/#circuits)
 ---
 
 ## Selected work
