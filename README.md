@@ -51,7 +51,8 @@ Rhombus turns a song into a living crystal that moves with the beat. Search for 
 ## Apex rush
 
 Multiplayer racing game with voice chat feature for private lobby
-![Race now](https://apex-rush-etdx.onrender.com/#circuits)
+[Race now](https://apex-rush-etdx.onrender.com)
+
 ---
 
 ## Selected work
