@@ -115,6 +115,10 @@ Multiplayer racing game with voice chat feature for private lobby
 - [The Space Between Words](https://sushanth-hebri.github.io/The-Space-Between-Words/): music and typography concept
 - [Vellfire experience](https://sushanth-hebri.github.io/vellfire-experience/)
 
+**Gaming**
+-[Apex Rush](https://apex-rush-etdx.onrender.com): Multiplayer racing game with voice chat for private lobby
+
+
 **Film**
 
 - [The Film Oracle](https://sushanth-hebri.github.io/The-Film-Oracle/)
@@ -129,6 +133,7 @@ Multiplayer racing game with voice chat feature for private lobby
 - [MERN auth](https://sushanth-auth.onrender.com/sign-in/): full-stack MERN sign-in system
 - [Green Estate](https://sushanth-hebri.github.io/Green-Estate_A_Real_Estate_Platform/): real estate platform demonstrating the Green Vision API
 - [Space Cards](https://github.com/Sushanth-Hebri/Spacecard-App-Versions-CP): space-themed card app, several versions
+
 
 ---
 
